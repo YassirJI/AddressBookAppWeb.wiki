@@ -5,7 +5,7 @@ As, for the other users, they are only allowed to list all the customers and add
 
 The app is responsive and can be seen on different screens with different layouts.
 
-And also you can check a video demo of the app on this link : youtube.com
+And also you can check a video demo of the app on this link : https://youtu.be/ZEfMWTiz57s
 
 Technically, this application is developed by using Spring boot, jpa, hibernate & Vaadin Frameworks, and hsqldb as database.
 ***
