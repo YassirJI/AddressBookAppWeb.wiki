@@ -14,3 +14,5 @@ Technically, this application is developed by using Spring boot, jpa, hibernate 
 username/password
 * admin/admin (Admin user)
 * yassirji/yassjir (normal user)
+
+(The data for demo is initialised by "DataInitiliser.java" class).
